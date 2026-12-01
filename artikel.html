@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artikel &amp; Edukasi Sablon Apparel | CUSTOMINSINI</title>
+    <link rel="icon" href="https://custominsini.infinityfreeapp.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-03-at-04.32.36-150x150.jpeg" sizes="32x32">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: { extend: { fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] } } }
+        }
+    </script>
+</head>
+<body class="bg-stone-50 text-stone-800 antialiased selection:bg-orange-500 selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-stone-900 text-white text-xs sm:text-sm py-2.5 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 text-center">
+            <p class="font-medium tracking-wide">Tips Memilih Bahan Kain, Jenis Sablon DTF vs Plastisol &amp; Panduan Merawat Kaos Custom!</p>
+            <a href="katalog.html" class="text-orange-400 font-bold hover:text-orange-300 transition">Belanja Katalog &rarr;</a>
+        </div>
+    </div>
+
+    <!-- Header & Navigation (7 Pages Bersih - Tanpa Custom Studio) -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-stone-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <img src="https://custominsini.infinityfreeapp.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-11-03-at-04.32.36.jpeg" alt="Logo Custominsini" class="w-11 h-11 rounded-xl object-cover shadow-sm group-hover:scale-105 transition">
+                    <div>
+                        <span class="block text-[11px] font-bold tracking-widest text-orange-600 uppercase">CUSTOMINSINI</span>
+                        <span class="text-base sm:text-lg font-extrabold text-stone-900 tracking-tight leading-none">Custom Sablon Apparel</span>
+                    </div>
+                </a>
+
+                <nav aria-label="Header menu" class="hidden lg:flex items-center space-x-6">
+                    <a href="index.html" class="text-sm font-semibold text-stone-600 hover:text-orange-600 transition">Home</a>
+                    <a href="about.html" class="text-sm font-semibold text-stone-600 hover:text-orange-600 transition">About Us</a>
+                    <a href="katalog.html" class="text-sm font-semibold text-stone-600 hover:text-orange-600 transition">Katalog</a>
+                    <a href="rekomendasi.html" class="text-sm font-semibold text-stone-600 hover:text-orange-600 transition">Rekomendasi</a>
+                    <a href="promo.html" class="text-sm font-semibold text-stone-600 hover:text-orange-600 transition">Promo</a>
+                    <a href="artikel.html" class="text-sm font-bold text-orange-600 border-b-2 border-orange-600 pb-1">Artikel</a>
+                    <a href="kontak.html" class="text-sm font-semibold text-stone-600 hover:text-orange-600 transition">Kontak Kami</a>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <a href="katalog.html" class="bg-stone-900 hover:bg-orange-600 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-full shadow-md transition">
+                        Mulai Belanja
+                    </a>
+                    <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-stone-600 hover:bg-stone-100" aria-label="Menu">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-stone-100 px-4 pt-2 pb-4 space-y-1">
+            <a href="index.html" class="block px-3 py-2 rounded-lg text-sm font-semibold text-stone-600 hover:bg-orange-50">Home</a>
+            <a href="about.html" class="block px-3 py-2 rounded-lg text-sm font-semibold text-stone-600 hover:bg-orange-50">About Us</a>
+            <a href="katalog.html" class="block px-3 py-2 rounded-lg text-sm font-semibold text-stone-600 hover:bg-orange-50">Katalog</a>
+            <a href="rekomendasi.html" class="block px-3 py-2 rounded-lg text-sm font-semibold text-stone-600 hover:bg-orange-50">Rekomendasi</a>
+            <a href="promo.html" class="block px-3 py-2 rounded-lg text-sm font-semibold text-stone-600 hover:bg-orange-50">Promo</a>
+            <a href="artikel.html" class="block px-3 py-2 rounded-lg text-sm font-bold text-orange-600 bg-orange-50">Artikel</a>
+            <a href="kontak.html" class="block px-3 py-2 rounded-lg text-sm font-semibold text-stone-600 hover:bg-orange-50">Kontak Kami</a>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="bg-stone-900 text-white py-14 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#ff5a1f_1px,transparent_1px)] [background-size:20px_20px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <span class="text-orange-400 text-xs font-extrabold uppercase tracking-widest">Blog &amp; Edukasi Apparel</span>
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight mt-2 mb-3">Artikel &amp; Panduan Custom Sablon</h1>
+            <p class="text-stone-300 max-w-2xl mx-auto text-sm sm:text-base">Pelajari perbedaan bahan Cotton Combed 30s vs 24s, teknik sablon DTF &amp; Plastisol, hingga cara merawat pakaian custom agar awet bertahun-tahun.</p>
+        </div>
+    </section>
+
+    <!-- Main Artikel Grid (Foto Background Putih) -->
+    <main class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Artikel 1 -->
+            <article class="bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col">
+                <div class="bg-white p-4 border-b border-stone-100">
+                    <img src="foto katalog/kaos personal.jpg"
+                         onerror="if(!this.dataset.t){this.dataset.t=1;this.src='foto katalog/kaos personal.jpeg'}else{this.src='foto katalog/kaos personal.png'}"
+                         alt="Cotton Combed 30s vs 24s" class="w-full h-56 object-contain">
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <div class="flex items-center gap-2 text-xs text-stone-400 font-bold mb-2">
+                        <span class="text-orange-600 uppercase">Panduan Bahan</span>
+                        <span>&bull;</span>
+                        <span>3 Menit Baca</span>
+                    </div>
+                    <h2 class="text-xl font-extrabold text-stone-900 leading-snug">Perbedaan Cotton Combed 30s dan 24s: Mana yang Paling Cocok?</h2>
+                    <p class="text-stone-600 text-sm mt-2 leading-relaxed flex-1">
+                        Masih bingung memilih ketebalan kain kaos custom? Simak perbandingan gramasi, tingkat kesejukan, dan kecocokannya untuk kebutuhan harian maupun brand distro.
+                    </p>
+                    <button onclick="openArticle(0)" class="mt-5 inline-flex items-center gap-1.5 text-sm font-extrabold text-orange-600 hover:text-orange-700 cursor-pointer">
+                        Baca Selengkapnya &rarr;
+                    </button>
+                </div>
+            </article>
+
+            <!-- Artikel 2 -->
+            <article class="bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col">
+                <div class="bg-white p-4 border-b border-stone-100">
+                    <img src="foto katalog/Hoodie custom.jpg"
+                         onerror="if(!this.dataset.t){this.dataset.t=1;this.src='foto katalog/Hoodie custom.jpeg'}else{this.src='foto katalog/Hoodie custom.png'}"
+                         alt="Sablon DTF vs Plastisol" class="w-full h-56 object-contain">
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <div class="flex items-center gap-2 text-xs text-stone-400 font-bold mb-2">
+                        <span class="text-orange-600 uppercase">Teknologi Cetak</span>
+                        <span>&bull;</span>
+                        <span>4 Menit Baca</span>
+                    </div>
+                    <h2 class="text-xl font-extrabold text-stone-900 leading-snug">Sablon DTF vs Plastisol: Keunggulan &amp; Kapan Harus Memilihnya</h2>
+                    <p class="text-stone-600 text-sm mt-2 leading-relaxed flex-1">
+                        Ingin cetak satuan dengan warna gradasi foto atau cetak partai besar untuk merchandise brand? Pahami karakter masing-masing teknik sablon sebelum memesan.
+                    </p>
+                    <button onclick="openArticle(1)" class="mt-5 inline-flex items-center gap-1.5 text-sm font-extrabold text-orange-600 hover:text-orange-700 cursor-pointer">
+                        Baca Selengkapnya &rarr;
+                    </button>
+                </div>
+            </article>
+
+            <!-- Artikel 3 -->
+            <article class="bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col">
+                <div class="bg-white p-4 border-b border-stone-100">
+                    <img src="foto katalog/Totebag custom.jpg"
+                         onerror="if(!this.dataset.t){this.dataset.t=1;this.src='foto katalog/Totebag custom.jpeg'}else{this.src='foto katalog/Totebag custom.png'}"
+                         alt="Cara Merawat Kaos dan Totebag Sablon" class="w-full h-56 object-contain">
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <div class="flex items-center gap-2 text-xs text-stone-400 font-bold mb-2">
+                        <span class="text-orange-600 uppercase">Tips Perawatan</span>
+                        <span>&bull;</span>
+                        <span>3 Menit Baca</span>
+                    </div>
+                    <h2 class="text-xl font-extrabold text-stone-900 leading-snug">5 Cara Merawat Kaos &amp; Totebag Sablon Agar Tidak Mudah Retak</h2>
+                    <p class="text-stone-600 text-sm mt-2 leading-relaxed flex-1">
+                        Hasil sablon yang awet bukan cuma soal kualitas tinta, tapi juga cara mencuci dan menyetrika. Terapkan 5 kebiasaan sederhana ini di rumah.
+                    </p>
+                    <button onclick="openArticle(2)" class="mt-5 inline-flex items-center gap-1.5 text-sm font-extrabold text-orange-600 hover:text-orange-700 cursor-pointer">
+                        Baca Selengkapnya &rarr;
+                    </button>
+                </div>
+            </article>
+
+            <!-- Artikel 4 -->
+            <article class="bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col">
+                <div class="bg-white p-4 border-b border-stone-100">
+                    <img src="foto katalog/Kaos Couple.jpg"
+                         onerror="if(!this.dataset.t){this.dataset.t=1;this.src='foto katalog/Kaos Couple.jpeg'}else{this.src='foto katalog/Kaos Couple.png'}"
+                         alt="Persiapan File Desain Siap Cetak" class="w-full h-56 object-contain">
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <div class="flex items-center gap-2 text-xs text-stone-400 font-bold mb-2">
+                        <span class="text-orange-600 uppercase">Tips Desain</span>
+                        <span>&bull;</span>
+                        <span>3 Menit Baca</span>
+                    </div>
+                    <h2 class="text-xl font-extrabold text-stone-900 leading-snug">Panduan Menyiapkan File Desain PNG Transparan Resolusi Tinggi</h2>
+                    <p class="text-stone-600 text-sm mt-2 leading-relaxed flex-1">
+                        Agar hasil cetak di kaos maupun hoodie tidak pecah atau buram, pastikan file desainmu memenuhi standar resolusi dan format warna yang tepat.
+                    </p>
+                    <button onclick="openArticle(3)" class="mt-5 inline-flex items-center gap-1.5 text-sm font-extrabold text-orange-600 hover:text-orange-700 cursor-pointer">
+                        Baca Selengkapnya &rarr;
+                    </button>
+                </div>
+            </article>
+
+            <!-- Artikel 5 -->
+            <article class="bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col">
+                <div class="bg-white p-4 border-b border-stone-100">
+                    <img src="foto katalog/Topi.jpg"
+                         onerror="if(!this.dataset.t){this.dataset.t=1;this.src='foto katalog/Topi.jpeg'}else{this.src='foto katalog/Topi.png'}"
+                         alt="Ide Merchandise Event &amp; Komunitas" class="w-full h-56 object-contain">
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <div class="flex items-center gap-2 text-xs text-stone-400 font-bold mb-2">
+                        <span class="text-orange-600 uppercase">Inspirasi Event</span>
+                        <span>&bull;</span>
+                        <span>4 Menit Baca</span>
+                    </div>
+                    <h2 class="text-xl font-extrabold text-stone-900 leading-snug">Ide Paket Merchandise Event Kampus &amp; Komunitas yang Bermanfaat</h2>
+                    <p class="text-stone-600 text-sm mt-2 leading-relaxed flex-1">
+                        Kombinasi kaos panitia, topi kru, dan totebag seminar kit terbukti jauh lebih fungsional dan disukai peserta dibanding souvenir sekali pakai.
+                    </p>
+                    <button onclick="openArticle(4)" class="mt-5 inline-flex items-center gap-1.5 text-sm font-extrabold text-orange-600 hover:text-orange-700 cursor-pointer">
+                        Baca Selengkapnya &rarr;
+                    </button>
+                </div>
+            </article>
+
+            <!-- Artikel 6 -->
+            <article class="bg-white rounded-3xl border border-stone-200 overflow-hidden shadow-sm hover:shadow-xl transition flex flex-col">
+                <div class="bg-white p-4 border-b border-stone-100">
+                    <img src="foto katalog/Celana joger.jpg"
+                         onerror="if(!this.dataset.t){this.dataset.t=1;this.src='foto katalog/Celana joger.jpeg'}else{this.src='foto katalog/Celana joger.png'}"
+                         alt="Mix and Match Streetwear Custom" class="w-full h-56 object-contain">
+                </div>
+                <div class="p-6 flex-1 flex flex-col">
+                    <div class="flex items-center gap-2 text-xs text-stone-400 font-bold mb-2">
+                        <span class="text-orange-600 uppercase">Fashion &amp; Style</span>
+                        <span>&bull;</span>
+                        <span>3 Menit Baca</span>
+                    </div>
+                    <h2 class="text-xl font-extrabold text-stone-900 leading-snug">Tips Mix &amp; Match Kaos Oversize, Jogger &amp; Topi Custom Harian</h2>
+                    <p class="text-stone-600 text-sm mt-2 leading-relaxed flex-1">
+                        Tampil keren dengan outfit buatan sendiri kini semakin mudah. Simak panduan memadukan warna pakaian dan penempatan grafis sablon yang seimbang.
+                    </p>
+                    <button onclick="openArticle(5)" class="mt-5 inline-flex items-center gap-1.5 text-sm font-extrabold text-orange-600 hover:text-orange-700 cursor-pointer">
+                        Baca Selengkapnya &rarr;
+                    </button>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- Modal Baca Artikel Lengkap -->
+    <div id="article-modal" class="fixed inset-0 z-50 hidden overflow-y-auto">
+        <div onclick="closeArticle()" class="fixed inset-0 bg-stone-950/75 backdrop-blur-xs"></div>
+        <div class="relative min-h-screen flex items-center justify-center p-4">
+            <div class="relative bg-white max-w-2xl w-full rounded-3xl shadow-2xl border border-stone-200 overflow-hidden z-10">
+                <div class="px-6 py-4 border-b border-stone-200 flex justify-between items-center bg-stone-50">
+                    <span id="modal-cat" class="text-xs font-extrabold uppercase tracking-wider text-orange-600">Kategori</span>
+                    <button onclick="closeArticle()" class="p-2 rounded-full hover:bg-stone-200 text-stone-600 cursor-pointer">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                    </button>
+                </div>
+                <div class="p-6 sm:p-8 space-y-4 max-h-[80vh] overflow-y-auto">
+                    <h3 id="modal-title" class="text-2xl font-extrabold text-stone-900 leading-tight"></h3>
+                    <div id="modal-body" class="text-stone-600 text-sm sm:text-base leading-relaxed space-y-3"></div>
+                    <div class="pt-4 border-t border-stone-100 flex flex-wrap justify-between items-center gap-3">
+                        <a href="katalog.html" class="bg-stone-900 hover:bg-orange-600 text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl transition">Pesan Produk Terkait di Katalog &rarr;</a>
+                        <button onclick="closeArticle()" class="bg-stone-200 hover:bg-stone-300 text-stone-800 text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl transition cursor-pointer">Tutup Artikel</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer (7 Pages Bersih) -->
+    <footer class="bg-stone-950 text-stone-400 py-14 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-stone-800">
+            <div class="space-y-3">
+                <div class="flex items-center gap-3">
+                    <img src="https://custominsini.infinityfreeapp.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-03-at-04.32.36.jpeg" alt="Logo Custominsini" class="w-11 h-11 rounded-xl object-cover">
+                    <div>
+                        <p class="text-white font-extrabold text-lg">Custom Sablon Kaos</p>
+                        <p class="text-xs text-orange-400 font-bold">CUSTOMINSINI</p>
+                    </div>
+                </div>
+                <p class="text-sm text-stone-400 leading-relaxed">Layanan pembuatan kaos kustom dan sablon berkualitas premium. Bebas desain tanpa minimal order.</p>
+            </div>
+            <div class="space-y-2 text-sm">
+                <h4 class="text-white font-bold uppercase tracking-wider text-xs mb-3">Kontak &amp; Workshop</h4>
+                <p>Telp / WA: <a href="https://wa.me/6283145314424" target="_blank" class="text-orange-400 font-semibold">+62 831-4531-4424 (EVA)</a></p>
+                <p>Email: <a href="mailto:custominsini@gmail.com" class="hover:text-white">custominsini@gmail.com</a></p>
+                <p>Alamat: Jalan Sumbing, Mojosongo RT 04 RW 09 Jebres, Surakarta, Jawa Tengah</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider text-xs mb-3">Menu Halaman</h4>
+                <ul class="grid grid-cols-2 gap-2 text-sm">
+                    <li><a href="index.html" class="hover:text-orange-400 transition">Home</a></li>
+                    <li><a href="about.html" class="hover:text-orange-400 transition">About Us</a></li>
+                    <li><a href="katalog.html" class="hover:text-orange-400 transition">Katalog</a></li>
+                    <li><a href="rekomendasi.html" class="hover:text-orange-400 transition">Rekomendasi</a></li>
+                    <li><a href="promo.html" class="hover:text-orange-400 transition">Promo</a></li>
+                    <li><a href="artikel.html" class="text-white font-semibold">Artikel</a></li>
+                    <li><a href="kontak.html" class="hover:text-orange-400 transition">Kontak Kami</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 text-center text-xs text-stone-500">
+            Copyright &copy; 2026 Custominsini. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        const articles = [
+            {
+                cat: 'Panduan Bahan',
+                title: 'Perbedaan Cotton Combed 30s dan 24s: Mana yang Paling Cocok?',
+                body: `<p><strong>1. Cotton Combed 30s (140–160 gsm):</strong> Memiliki karakteristik kain yang lebih tipis, ringan, dan sangat adem dipakai di cuaca panas. Jenis ini paling banyak dipilih untuk kaos harian, kaos panitia event, dan kaos couple.</p>
+                       <p><strong>2. Cotton Combed 24s (175–190 gsm):</strong> Kainnya lebih tebal dibanding 30s namun tetap lembut dan menyerap keringat. Sangat ideal untuk potongan <em>oversize streetwear</em> atau brand clothing distro yang menginginkan tampilan baju lebih jatuh dan kokoh.</p>`
+            },
+            {
+                cat: 'Teknologi Cetak',
+                title: 'Sablon DTF vs Plastisol: Keunggulan & Kapan Harus Memilihnya',
+                body: `<p><strong>Sablon DTF (Direct Transfer Film):</strong> Mampu mencetak desain penuh warna (full color), gradasi halus, hingga foto tanpa batasan jumlah warna. Sangat cocok untuk pesanan satuan maupun lusinan dengan proses cepat 1–3 hari.</p>
+                       <p><strong>Sablon Plastisol:</strong> Tinta berbasis minyak standar distro dengan tekstur solid dan daya tahan luar biasa. Direkomendasikan untuk produksi massal minimal 24 pcs dengan desain 1–4 warna solid.</p>`
+            },
+            {
+                cat: 'Tips Perawatan',
+                title: '5 Cara Merawat Kaos & Totebag Sablon Agar Tidak Mudah Retak',
+                body: `<p>1. Balik posisi kaos (bagian dalam di luar) saat mencuci dan menjemur.<br>
+                       2. Hindari merendam pakaian dengan pemutih atau deterjen keras terlalu lama.<br>
+                       3. Jangan menyikat langsung permukaan gambar sablon.<br>
+                       4. Setrika dengan suhu sedang dan hindari menempelkan pelat panas langsung ke atas sablon.<br>
+                       5. Simpan dengan cara dilipat rapi atau digantung menggunakan hanger yang tidak merusak kerah.</p>`
+            },
+            {
+                cat: 'Tips Desain',
+                title: 'Panduan Menyiapkan File Desain PNG Transparan Resolusi Tinggi',
+                body: `<p>Untuk mendapatkan hasil sablon yang tajam tanpa pinggiran bergerigi, simpan desain dalam format <strong>PNG tanpa background (transparan)</strong> dengan resolusi minimal <strong>300 DPI</strong> dan lebar kanvas minimal 2500 pixel.</p>
+                       <p>Jika kamu hanya memiliki file JPG atau sketsa kasar, tim desain CUSTOMINSINI siap membantu merapikan (trace) desainmu sebelum proses cetak dimulai.</p>`
+            },
+            {
+                cat: 'Inspirasi Event',
+                title: 'Ide Paket Merchandise Event Kampus & Komunitas yang Bermanfaat',
+                body: `<p>Panitia seminar atau makrab kampus sering kali mencari souvenir yang berkesan sekaligus terpakai jangka panjang. Kombinasi <strong>Kaos Combed 30s + Totebag Kanvas Resleting</strong> menjadi paket favorit karena fungsional untuk kuliah sehari-hari dan membawa laptop.</p>`
+            },
+            {
+                cat: 'Fashion & Style',
+                title: 'Tips Mix & Match Kaos Oversize, Jogger & Topi Custom Harian',
+                body: `<p>Padukan kaos oversize hitam atau putih dengan desain tipografi minimalis di dada kiri dan grafis besar di punggung bersama <strong>Celana Jogger Baby Terry</strong> abu misty serta <strong>Topi Baseball Custom</strong> senada untuk tampilan kasual yang rapi.</p>`
+            }
+        ];
+
+        function openArticle(index) {
+            const art = articles[index];
+            document.getElementById('modal-cat').textContent = art.cat;
+            document.getElementById('modal-title').textContent = art.title;
+            document.getElementById('modal-body').innerHTML = art.body;
+            document.getElementById('article-modal').classList.remove('hidden');
+        }
+
+        function closeArticle() {
+            document.getElementById('article-modal').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>

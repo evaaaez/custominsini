@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | CUSTOMINSINI - Custom Sablon Apparel</title>
+    <link rel="icon" href="https://custominsini.infinityfreeapp.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-03-at-04.32.36-150x150.jpeg" sizes="32x32">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: { extend: { fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] } } }
+        }
+    </script>
+</head>
+<body class="bg-stone-50 text-stone-800 antialiased selection:bg-orange-500 selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-stone-900 text-white text-xs sm:text-sm py-2.5 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1 text-center">
+            <p class="font-medium tracking-wide">Workshop Sablon &amp; Konveksi Kaos Custom Terpercaya di Surakarta — Bebas Desain Tanpa Minimal Order!</p>
+            <a href="katalog.html" class="text-orange-400 font-bold hover:text-orange-300 transition">Lihat Katalog &rarr;</a>
+        </div>
+    </div>
+
+    <!-- Header & Navigation (7 Pages Bersih) -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-stone-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <img src="https://custominsini.infinityfreeapp.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-11-03-at-04.32.36.jpeg" alt="Logo Custominsini" class="w-11 h-11 rounded-xl object-cover shadow-sm group-hover:scale-105 transition">
+                    <div>
+                        <span class="block text-[11px] font-bold tracking-widest text-orange-600 uppercase">CUSTOMINSINI</span>
+                        <span class="text-base sm:text-lg font-extrabold text-stone-900 tracking-tight leading-none">Custom Sablon Apparel</span>
+                    </div>
+                </a>
+
+                <nav aria-label="Header menu" class="hidden lg:flex items-center space-x-6">
+                    <a href="index.html" class="text-sm font-semibold text-stone-600 hover:text-orange-600 transition">Home</a>
+                    <a href="about.html" class="text-sm font-bold text-orange-600 border-b-2 border-orange-600 pb-1">About Us</a>
+                    <a href="katalog.html" class="text-sm font-semibold text-stone-600 hover:text-orange-600 transition">Katalog</a>
+                    <a href="rekomendasi.html" class="text-sm font-semibold text-stone-600 hover:text-orange-600 transition">Rekomendasi</a>
+                    <a href="promo.html" class="text-sm font-semibold text-stone-600 hover:text-orange-600 transition">Promo</a>
+                    <a href="artikel.html" class="text-sm font-semibold text-stone-600 hover:text-orange-600 transition">Artikel</a>
+                    <a href="kontak.html" class="text-sm font-semibold text-stone-600 hover:text-orange-600 transition">Kontak Kami</a>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <a href="katalog.html" class="bg-stone-900 hover:bg-orange-600 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-full shadow-md transition">
+                        Mulai Belanja
+                    </a>
+                    <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-stone-600 hover:bg-stone-100" aria-label="Menu">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-stone-100 px-4 pt-2 pb-4 space-y-1">
+            <a href="index.html" class="block px-3 py-2 rounded-lg text-sm font-semibold text-stone-600 hover:bg-orange-50">Home</a>
+            <a href="about.html" class="block px-3 py-2 rounded-lg text-sm font-bold text-orange-600 bg-orange-50">About Us</a>
+            <a href="katalog.html" class="block px-3 py-2 rounded-lg text-sm font-semibold text-stone-600 hover:bg-orange-50">Katalog</a>
+            <a href="rekomendasi.html" class="block px-3 py-2 rounded-lg text-sm font-semibold text-stone-600 hover:bg-orange-50">Rekomendasi</a>
+            <a href="promo.html" class="block px-3 py-2 rounded-lg text-sm font-semibold text-stone-600 hover:bg-orange-50">Promo</a>
+            <a href="artikel.html" class="block px-3 py-2 rounded-lg text-sm font-semibold text-stone-600 hover:bg-orange-50">Artikel</a>
+            <a href="kontak.html" class="block px-3 py-2 rounded-lg text-sm font-semibold text-stone-600 hover:bg-orange-50">Kontak Kami</a>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="bg-stone-900 text-white py-14 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#ff5a1f_1px,transparent_1px)] [background-size:20px_20px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <span class="text-orange-400 text-xs font-extrabold uppercase tracking-widest">Tentang Kami</span>
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight mt-2 mb-3">Mengenal CUSTOMINSINI</h1>
+            <p class="text-stone-300 max-w-2xl mx-auto text-sm sm:text-base">Layanan sablon apparel kustom asal Surakarta yang membantu siapa saja mewujudkan desain pribadi, seragam komunitas, hingga merilis brand clothing lokal.</p>
+        </div>
+    </section>
+
+    <!-- Main About Content -->
+    <main class="py-14 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-5 bg-white rounded-3xl border border-stone-200 p-6 shadow-sm">
+                <img src="foto katalog/kaos personal.jpg"
+                     onerror="if(!this.dataset.t){this.dataset.t=1;this.src='foto katalog/kaos personal.jpeg'}else{this.src='foto katalog/kaos personal.png'}"
+                     alt="Kualitas Produksi Custominsini" class="w-full h-80 object-contain">
+            </div>
+            <div class="lg:col-span-7 space-y-4">
+                <span class="text-orange-600 font-bold uppercase tracking-widest text-xs">Cerita &amp; Komitmen Kami</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-stone-900 leading-tight">Bebas Berekspresi Tanpa Batas Minimal Order</h2>
+                <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
+                    <strong>CUSTOMINSINI</strong> hadir dari semangat untuk memberikan kemudahan cetak sablon berkualitas distro bagi semua kalangan—mulai dari pemesanan 1 potong kaos hadiah pribadi, baju couple, kebutuhan event kampus, hingga produksi massal brand lokal.
+                </p>
+                <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
+                    Berbasis di Mojosongo, Jebres, Surakarta, kami memadukan material <strong>100% Cotton Combed 30s &amp; 24s</strong> dengan mesin sablon <strong>DTF High-Detail</strong> dan <strong>Plastisol</strong> agar setiap warna desain tercetak tajam, lentur, dan awet dicuci berulang kali.
+                </p>
+                <div class="grid grid-cols-3 gap-4 pt-3">
+                    <div class="bg-white p-4 rounded-2xl border border-stone-200 text-center">
+                        <p class="text-2xl font-extrabold text-orange-600">1 Pcs</p>
+                        <p class="text-xs font-semibold text-stone-500 mt-1">Bisa Order Satuan</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl border border-stone-200 text-center">
+                        <p class="text-2xl font-extrabold text-stone-900">1–3 Hari</p>
+                        <p class="text-xs font-semibold text-stone-500 mt-1">Proses Pengerjaan</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-2xl border border-stone-200 text-center">
+                        <p class="text-2xl font-extrabold text-emerald-600">100%</p>
+                        <p class="text-xs font-semibold text-stone-500 mt-1">Garansi Kualitas</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Visi Misi & Keunggulan -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-3xl border border-stone-200 p-7 shadow-sm space-y-2">
+                <span class="text-xs font-extrabold uppercase text-orange-600">01 • Kualitas Bahan</span>
+                <h3 class="text-xl font-extrabold text-stone-900">Kain Standar Distro</h3>
+                <p class="text-sm text-stone-600 leading-relaxed">Menggunakan Cotton Combed 30s/24s, Cotton Fleece, dan Kanvas tebal pilihan yang adem, lembut, dan nyaman dipakai seharian.</p>
+            </div>
+            <div class="bg-white rounded-3xl border border-stone-200 p-7 shadow-sm space-y-2">
+                <span class="text-xs font-extrabold uppercase text-orange-600">02 • Presisi Cetak</span>
+                <h3 class="text-xl font-extrabold text-stone-900">Tinta Tajam &amp; Elastis</h3>
+                <p class="text-sm text-stone-600 leading-relaxed">Teknologi DTF dan Plastisol menghasilkan detail gambar kecil maupun gradasi foto dengan daya rekat kuat dan tidak mudah retak.</p>
+            </div>
+            <div class="bg-white rounded-3xl border border-stone-200 p-7 shadow-sm space-y-2">
+                <span class="text-xs font-extrabold uppercase text-orange-600">03 • Pelayanan Ramah</span>
+                <h3 class="text-xl font-extrabold text-stone-900">Gratis Konsultasi Desain</h3>
+                <p class="text-sm text-stone-600 leading-relaxed">Belum punya file siap cetak? Tim kami siap membantu merapikan ukuran dan posisi desain sebelum masuk tahap produksi.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (7 Pages Bersih) -->
+    <footer class="bg-stone-950 text-stone-400 py-14 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-stone-800">
+            <div class="space-y-3">
+                <div class="flex items-center gap-3">
+                    <img src="https://custominsini.infinityfreeapp.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-03-at-04.32.36.jpeg" alt="Logo Custominsini" class="w-11 h-11 rounded-xl object-cover">
+                    <div>
+                        <p class="text-white font-extrabold text-lg">Custom Sablon Kaos</p>
+                        <p class="text-xs text-orange-400 font-bold">CUSTOMINSINI</p>
+                    </div>
+                </div>
+                <p class="text-sm text-stone-400 leading-relaxed">Layanan pembuatan kaos kustom dan sablon berkualitas premium. Bebas desain tanpa minimal order.</p>
+            </div>
+            <div class="space-y-2 text-sm">
+                <h4 class="text-white font-bold uppercase tracking-wider text-xs mb-3">Kontak &amp; Workshop</h4>
+                <p>Telp / WA: <a href="https://wa.me/6283145314424" target="_blank" class="text-orange-400 font-semibold">+62 831-4531-4424 (EVA)</a></p>
+                <p>Email: <a href="mailto:custominsini@gmail.com" class="hover:text-white">custominsini@gmail.com</a></p>
+                <p>Alamat: Jalan Sumbing, Mojosongo RT 04 RW 09 Jebres, Surakarta, Jawa Tengah</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold uppercase tracking-wider text-xs mb-3">Menu Halaman</h4>
+                <ul class="grid grid-cols-2 gap-2 text-sm">
+                    <li><a href="index.html" class="hover:text-orange-400 transition">Home</a></li>
+                    <li><a href="about.html" class="text-white font-semibold">About Us</a></li>
+                    <li><a href="katalog.html" class="hover:text-orange-400 transition">Katalog</a></li>
+                    <li><a href="rekomendasi.html" class="hover:text-orange-400 transition">Rekomendasi</a></li>
+                    <li><a href="promo.html" class="hover:text-orange-400 transition">Promo</a></li>
+                    <li><a href="artikel.html" class="hover:text-orange-400 transition">Artikel</a></li>
+                    <li><a href="kontak.html" class="hover:text-orange-400 transition">Kontak Kami</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 text-center text-xs text-stone-500">
+            Copyright &copy; 2026 Custominsini. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
